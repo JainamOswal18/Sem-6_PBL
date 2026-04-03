@@ -1,0 +1,5 @@
+{
+  "name": "PBL Learning Assistant",
+  "description": "A RAG-based intelligent tutor for Cloud Computing, Deep Learning, and Information Retrieval using Gemini AI.",
+  "requestFramePermissions": []
+}
